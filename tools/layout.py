@@ -12,10 +12,11 @@ are skipped: the word at 0x80001800 is overwritten by the OS early on. The
 routines hold no variables of their own: the GameCube hooks keep their small
 state in zeroed padding inside the game's own first text section (STATE = 0x800043C0).
 """
+
 CAVE_BASE = 0x80001820
 CAVE_LIMIT = 0x80003000
 
-GC_BASE = 0x80001820          # GameCube controller hook trampolines
+GC_BASE = 0x80001820  # GameCube controller hook trampolines
 GC_END = 0x80003000
 
-WINDOWS = {'gc': (GC_BASE, GC_END)}
+WINDOWS = {"gc": (GC_BASE, GC_END)}
